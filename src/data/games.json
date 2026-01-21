@@ -1,0 +1,253 @@
+[
+  {
+    "id": "1",
+    "title": "PUBG Mobile",
+    "coverPhoto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9p3qpBvwUxeGcxpy1Hv7gRbOJW4uAP_t88w&s",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game with intense multiplayer action.",
+    "ratings": 4.5,
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty: Mobile",
+    "coverPhoto": "https://play-lh.googleusercontent.com/_gEo4xH5o5m5Vd0a8J7mB5TzQfB0yYv9nLqzqk7f6eM=w526-h296-rw",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "COD Mobile delivers console-quality FPS gameplay on mobile devices.",
+    "ratings": 4.7,
+    "developer": "Activision"
+  },
+  {
+    "id": "3",
+    "title": "Free Fire",
+    "coverPhoto": "https://dl.dir.freefiremobile.com/common/web_event/hash/54f31449f5f91cf0cc223cc635cd5952jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://ff.garena.com",
+    "description": "Free Fire is a survival shooter with quick matches and unique characters.",
+    "ratings": 4.2,
+    "developer": "Garena"
+  },
+  {
+    "id": "4",
+    "title": "Minecraft",
+    "coverPhoto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfvHa3vx9lpsAhUCKiJFW3nHBjVF981u64r2kcFkmWgS-rvTQm07O_lGz1vS2ysmyaD9J1CZMx4ftGgVFVJnj9IIb0QvYrVUiybELbKug&s",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net",
+    "description": "Minecraft is a creative sandbox game with endless exploration.",
+    "ratings": 4.8,
+    "developer": "Mojang"
+  },
+  {
+    "id": "5",
+    "title": "Among Us",
+    "coverPhoto": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/capsule_616x353.jpg",
+    "category": "Party",
+    "downloadLink": "https://www.innersloth.com/games/among-us/",
+    "description": "A multiplayer party game of teamwork and betrayal.",
+    "ratings": 4.1,
+    "developer": "Innersloth"
+  },
+  {
+    "id": "6",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://play-lh.googleusercontent.com/JbuEilzt73-HaAFQa24R62akB6OnDVHvjCcRFcDRmDjkC61dYTe85Cxuv0H6bZZTgQ=w526-h296-rw",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Build villages, train troops, and battle in Clan Wars.",
+    "ratings": 4.6,
+    "developer": "Supercell"
+  },
+
+  {
+    "id": "7",
+    "title": "Clash Royale",
+    "coverPhoto": "https://play-lh.googleusercontent.com/3kqB4E5JkEZZsDqV1j8Z9uZ8jJZB.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashroyale/",
+    "description": "Real-time multiplayer strategy card game.",
+    "ratings": 4.4,
+    "developer": "Supercell"
+  },
+  {
+    "id": "8",
+    "title": "Asphalt 9: Legends",
+    "coverPhoto": "https://play-lh.googleusercontent.com/6E1zPz0b.jpg",
+    "category": "Racing",
+    "downloadLink": "https://www.gameloft.com/game/asphalt-9",
+    "description": "High-speed arcade racing with stunning graphics.",
+    "ratings": 4.6,
+    "developer": "Gameloft"
+  },
+  {
+    "id": "9",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://upload.wikimedia.org/wikipedia/en/5/5d/Genshin_Impact_cover.jpg",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "Open-world action RPG with anime-style visuals.",
+    "ratings": 4.7,
+    "developer": "HoYoverse"
+  },
+  {
+    "id": "10",
+    "title": "Brawl Stars",
+    "coverPhoto": "https://play-lh.googleusercontent.com/brawlstars.jpg",
+    "category": "Action",
+    "downloadLink": "https://supercell.com/en/games/brawlstars/",
+    "description": "Fast-paced multiplayer brawler.",
+    "ratings": 4.5,
+    "developer": "Supercell"
+  },
+  {
+    "id": "11",
+    "title": "Subway Surfers",
+    "coverPhoto": "https://play-lh.googleusercontent.com/subway.jpg",
+    "category": "Endless Runner",
+    "downloadLink": "https://sybogames.com/subway-surfers/",
+    "description": "Endless runner game with colorful visuals.",
+    "ratings": 4.4,
+    "developer": "SYBO Games"
+  },
+  {
+    "id": "12",
+    "title": "Temple Run 2",
+    "coverPhoto": "https://play-lh.googleusercontent.com/templerun2.jpg",
+    "category": "Endless Runner",
+    "downloadLink": "https://imangistudios.com/templerun2/",
+    "description": "Run, jump, and escape in endless temples.",
+    "ratings": 4.3,
+    "developer": "Imangi Studios"
+  },
+  {
+    "id": "13",
+    "title": "FIFA Mobile",
+    "coverPhoto": "https://play-lh.googleusercontent.com/fifa.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/fifa/fifa-mobile",
+    "description": "Football action with real clubs and players.",
+    "ratings": 4.2,
+    "developer": "EA Sports"
+  },
+  {
+    "id": "14",
+    "title": "8 Ball Pool",
+    "coverPhoto": "https://play-lh.googleusercontent.com/8ballpool.jpg",
+    "category": "Sports",
+    "downloadLink": "https://miniclip.com/games/8-ball-pool",
+    "description": "Multiplayer pool game.",
+    "ratings": 4.6,
+    "developer": "Miniclip"
+  },
+  {
+    "id": "15",
+    "title": "Pokemon GO",
+    "coverPhoto": "https://play-lh.googleusercontent.com/pokemongo.jpg",
+    "category": "AR",
+    "downloadLink": "https://pokemongolive.com/",
+    "description": "Catch Pokémon in the real world using AR.",
+    "ratings": 4.3,
+    "developer": "Niantic"
+  },
+  {
+    "id": "16",
+    "title": "Candy Crush Saga",
+    "coverPhoto": "https://play-lh.googleusercontent.com/candycrush.jpg",
+    "category": "Puzzle",
+    "downloadLink": "https://www.king.com/game/candycrush",
+    "description": "Addictive match-3 puzzle game.",
+    "ratings": 4.4,
+    "developer": "King"
+  },
+  {
+    "id": "17",
+    "title": "Hill Climb Racing",
+    "coverPhoto": "https://play-lh.googleusercontent.com/hillclimb.jpg",
+    "category": "Racing",
+    "downloadLink": "https://fingersoft.com/games/hill-climb-racing/",
+    "description": "Physics-based driving game.",
+    "ratings": 4.2,
+    "developer": "Fingersoft"
+  },
+  {
+    "id": "18",
+    "title": "Plants vs Zombies",
+    "coverPhoto": "https://play-lh.googleusercontent.com/pvz.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://www.ea.com/games/plants-vs-zombies",
+    "description": "Defend your home with plants.",
+    "ratings": 4.5,
+    "developer": "PopCap Games"
+  },
+  {
+    "id": "19",
+    "title": "Roblox",
+    "coverPhoto": "https://play-lh.googleusercontent.com/roblox.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://www.roblox.com/",
+    "description": "Create and play games made by other users.",
+    "ratings": 4.3,
+    "developer": "Roblox Corporation"
+  },
+  {
+    "id": "20",
+    "title": "Stumble Guys",
+    "coverPhoto": "https://play-lh.googleusercontent.com/stumbleguys.jpg",
+    "category": "Party",
+    "downloadLink": "https://stumbleguys.com/",
+    "description": "Fun knockout multiplayer game.",
+    "ratings": 4.1,
+    "developer": "Kitka Games"
+  },
+  {
+    "id": "21",
+    "title": "Shadow Fight 3",
+    "coverPhoto": "https://play-lh.googleusercontent.com/shadowfight3.jpg",
+    "category": "Fighting",
+    "downloadLink": "https://nekki.com/games/shadow-fight-3/",
+    "description": "Intense 3D fighting game.",
+    "ratings": 4.6,
+    "developer": "Nekki"
+  },
+  {
+    "id": "22",
+    "title": "Ludo King",
+    "coverPhoto": "https://play-lh.googleusercontent.com/ludoking.jpg",
+    "category": "Board",
+    "downloadLink": "https://ludoking.com/",
+    "description": "Classic board game with online multiplayer.",
+    "ratings": 4.3,
+    "developer": "Gametion"
+  },
+  {
+    "id": "23",
+    "title": "Dead Trigger 2",
+    "coverPhoto": "https://play-lh.googleusercontent.com/deadtrigger2.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.madfingergames.com/dead-trigger-2/",
+    "description": "Zombie FPS survival game.",
+    "ratings": 4.5,
+    "developer": "Madfinger Games"
+  },
+  {
+    "id": "24",
+    "title": "Modern Combat 5",
+    "coverPhoto": "https://play-lh.googleusercontent.com/moderncombat5.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.gameloft.com/game/modern-combat-5",
+    "description": "Console-like FPS action on mobile.",
+    "ratings": 4.4,
+    "developer": "Gameloft"
+  },
+  {
+    "id": "25",
+    "title": "Angry Birds 2",
+    "coverPhoto": "https://play-lh.googleusercontent.com/angrybirds2.jpg",
+    "category": "Puzzle",
+    "downloadLink": "https://www.rovio.com/games/angry-birds-2/",
+    "description": "Slingshot puzzle fun with birds.",
+    "ratings": 4.2,
+    "developer": "Rovio"
+  }
+]
